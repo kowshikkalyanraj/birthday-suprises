@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎂 Happy Birthday!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti"></canvas>
+
+  <!-- Floating Hearts -->
+  <div class="hearts"></div>
+
+  <!-- Welcome Screen -->
+  <div class="container">
+    <h1 class="title">Hey Bestie 💖</h1>
+    <p class="subtitle">I have a little surprise for you!</p>
+    <button id="revealBtn">Click to Reveal 🎈</button>
+  </div>
+
+  <!-- Surprise Section -->
+  <div class="surprise hidden">
+    <h2 class="message typewriter">🎂 Happy Birthday, My Best Friend! 🎂</h2>
+    <p class="text">You make life brighter every single day 💕</p>
+    <button id="showPicsBtn">Show Our Memories 📸</button>
+
+    <!-- Photo Gallery -->
+    <div class="gallery hidden">
+      <div class="carousel">
+        <img src="images/pic1.jpg" alt="Memory 1">
+        <img src="images/pic2.jpg" alt="Memory 2">
+        <img src="images/pic3.jpg" alt="Memory 3">
+      </div>
+      <button id="videoBtn">Play Your Surprise Video 🎬</button>
+    </div>
+
+    <!-- Video Section -->
+    <div class="video hidden">
+      <video controls width="400">
+        <source src="video.mp4" type="video/mp4">
+      </video>
+      <p class="final-text">🎈 Happy Birthday! You mean the world to me 💞</p>
+      <button id="replayBtn">Replay Surprise 🔁</button>
+    </div>
+  </div>
+
+  <!-- Confetti Library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
